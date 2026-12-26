@@ -186,7 +186,7 @@ We applied \Bconfigs{} sensing configurations (5 resolutions $\times$ 4 noise le
 \toprule
 $\sigma_n$ (mA) & 6 bit & 8 bit & 10 bit & 12 bit & 14 bit \\
 \midrule
-\input{tab_bits.tex}
+\csname @@input\endcsname tab_bits.tex
 \bottomrule
 \end{tabular}
 \caption{Sensing-chain RMS error (rad), $\tau_c = 0.03$\,N\,m, $I_{fs}=\pm2$\,A.}
@@ -197,7 +197,7 @@ $\sigma_n$ (mA) & 6 bit & 8 bit & 10 bit & 12 bit & 14 bit \\
 \toprule
 $\tau_c$ (N\,m) & Sweep & Static \\
 \midrule
-\input{tab_fric.tex}
+\csname @@input\endcsname tab_fric.tex
 \bottomrule
 \end{tabular}
 \caption{Total RMS error (rad), 12 bit, 1\,mA.}
@@ -260,7 +260,7 @@ The current of a wrist actuator is enough to measure, and to control, the angle 
 
 \paragraph{Reproducibility.} The simulation model, motor and sensing-chain model, estimator, controller, raw results and figure scripts are archived at \url{https://doi.org/10.5281/zenodo.23264189} (release v1.0.0 of \url{https://github.com/CAN-Aidoo/motor-current-pivoting}). Every number in this paper is generated from the result files by a script rather than typed by hand.
 
-\paragraph{Use of AI tools.} An AI assistant (Claude, Anthropic) was used to write and debug simulation and analysis code and to draft and edit the text. The author directed the study, reviewed the code and results, and is responsible for the content.
+\paragraph{Use of AI tools.} The author set the research question, directed the work, made the study's decisions and is solely responsible for the content. Anthropic's Claude was used under the author's direction as an assistive tool for writing and debugging simulation and analysis code, and drafting and editing the text. It is not an author.
 
 \begin{thebibliography}{99}\small
 \bibitem{holladay2015} A.~Holladay, R.~Paolini, and M.~T.~Mason, ``A general framework for open-loop pivoting,'' in \emph{Proc.\ IEEE Int.\ Conf.\ Robotics and Automation (ICRA)}, 2015, pp.~3675--3681.

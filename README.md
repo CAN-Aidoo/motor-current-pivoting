@@ -67,7 +67,7 @@ If you use this code, please cite the preprint (see `CITATION.cff`). The arXiv i
 
 ## AI assistance
 
-An AI assistant (Claude, Anthropic) was used to write and debug parts of this code and to draft the paper. The author directed the study, reviewed the code and results, and is responsible for the content.
+The author set the research question, directed the work, made the study's decisions and is solely responsible for the content. Anthropic's Claude was used under the author's direction as an assistive tool for writing and debugging parts of this code, and drafting the paper. It is not an author.
 
 ## Licence
 
